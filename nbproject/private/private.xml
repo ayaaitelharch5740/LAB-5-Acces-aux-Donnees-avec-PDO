@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/PhpProject5/src/Entity/Filiere.php</file>
+            <file>file:/C:/xampp/htdocs/PhpProject5/src/Entity/Etudiant.php</file>
+            <file>file:/C:/xampp/htdocs/PhpProject5/src/Dao/FiliereDao.php</file>
+            <file>file:/C:/xampp/htdocs/PhpProject5/bootstrap.php</file>
+            <file>file:/C:/xampp/htdocs/PhpProject5/index.php</file>
+            <file>file:/C:/xampp/htdocs/PhpProject5/src/Log/Logger.php</file>
+            <file>file:/C:/xampp/htdocs/PhpProject5/src/Dao/EtudiantDao.php</file>
+            <file>file:/C:/xampp/htdocs/PhpProject5/src/Database/DBConnection.php</file>
+            <file>file:/C:/xampp/htdocs/PhpProject5/logs/pdo_errors.log</file>
+            <file>file:/C:/xampp/htdocs/PhpProject5/src/test_dao.php</file>
+            <file>file:/C:/xampp/htdocs/PhpProject5/config/db.php</file>
+        </group>
+    </open-files>
+</project-private>
